@@ -1,0 +1,3 @@
+bool isWebOnline() {
+  return true;
+}
